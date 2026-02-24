@@ -1,0 +1,4 @@
+Here is the third text file. It serves as another example with more text data. By using this file, we aim to improve the model's performance.
+The text in this file focuses on historical events, famous personalities, and significant milestones. This variety ensures the model encounters a wide range of topics.
+Including such diverse content helps in training the model to be more versatile and accurate. The text also contains information about different cultures and traditions, adding to the richness of the dataset.
+Overall, this file is intended to broaden the scope of the training data, making the model more effective in real-world applications.

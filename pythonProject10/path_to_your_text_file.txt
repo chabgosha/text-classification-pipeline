@@ -1,0 +1,4 @@
+This is the first sample text file. It contains a variety of words and sentences. This file is used for testing the text processing and classification model.
+The main purpose of this file is to provide a comprehensive example for the model. The text includes different words, phrases, and sentences to mimic real-world data.
+It is crucial to have diverse data for training the model effectively. The more varied the text, the better the model can generalize.
+This file contains sentences about different topics, ranging from technology to everyday life. By including such a variety of content, we aim to enhance the model's ability to process and classify text accurately.

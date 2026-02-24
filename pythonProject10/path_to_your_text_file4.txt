@@ -1,0 +1,5 @@
+This is the fourth sample text file. It also contains sample text for the purpose of enhancing the classification model. The text in this file is slightly different from the others.
+It includes content related to sports, health, and fitness. By incorporating these topics, we aim to provide a well-rounded dataset for the model.
+The sentences in this file discuss various sports activities, the importance of physical health, and tips for maintaining a healthy lifestyle.
+This diversity in content helps the model to learn from different types of text, improving its overall accuracy and performance.
+The ultimate goal is to build a robust classification model capable of handling diverse data inputs.

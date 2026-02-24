@@ -1,0 +1,4 @@
+This is the second sample text file. It includes different content compared to the first file. The purpose of this file is to provide additional data for the classification model.
+The text here is designed to be distinct from the text in the first file to test the model's ability to differentiate between various inputs.
+This file includes sentences about nature, science, and human activities. By offering a different perspective, this text aims to challenge the model further.
+The goal is to ensure the model can handle diverse datasets and produce accurate classifications. Having varied training data is essential for developing robust machine learning models.
